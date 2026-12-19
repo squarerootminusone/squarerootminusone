@@ -1,4 +1,4 @@
-Hi, I'm Paul and I'm interested in AI and Robotics. I'm maintaining an extended fork of [NablaEngine](https://github.com/squarerootminusone/NablaEngine), a differentiable GPU physics simulator for dexterous manipulation. I also worked on differentiation in chaotic systems, [topology optimization](https://github.com/squarerootminusone/PhysicsInformedDiffusionModels), [hyperspectral imaging](https://paulm.ist/papers/hyperspectral-mineral-mapping.pdf), and [TAL](https://ieeexplore.ieee.org/document/10350397).
+Hi, I'm Paul and I'm interested in AI and Robotics. I'm maintaining an extended fork of [NablaEngine](https://github.com/squarerootminusone/NablaEngine), a differentiable GPU physics simulator for dexterous manipulation. I also worked on differentiation in chaotic systems, [topology optimization](https://github.com/squarerootminusone/PhysicsInformedDiffusionModels), [hyperspectral imaging](https://github.com/squarerootminusone/squarerootminusone/blob/main/papers/hyperspectral-mineral-mapping.pdf), and [TAL](https://ieeexplore.ieee.org/document/10350397).
 
 ### Robotics
 
