@@ -1,4 +1,11 @@
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/robotics-dark.svg"><img src="assets/robotics-light.svg" width="49%" alt="Robotics. NablaEngine: differentiable GPU physics engine with exact simulation gradients, checked against MuJoCo. Physical Analysis: browser previewer for simulated episodes, with 3D replays, contacts and forces. Play2Perfect on NablaEngine: dexterous hand manipulation learned by backpropagating through the simulator instead of PPO."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img src="assets/ai-light.svg" width="49%" alt="AI. VLA backbones: newer VLM backbones transplanted into small vision-language-action policies, evaluated on LIBERO. PIDM: physics-informed diffusion models for topology optimization and Darcy flow. Hyperspectral imaging: zero-shot super-resolution and mineral mapping for AVIRIS-NG images (TU Delft, January 2026)."></picture>
-</p>
+### Robotics
+
+- **[NablaEngine](https://github.com/squarerootminusone/NablaEngine)**: differentiable GPU physics engine with exact simulation gradients, checked against MuJoCo.
+- **Physical Analysis**: browser previewer for simulated episodes, with 3D replays, contacts and forces.
+- **Play2Perfect on NablaEngine**: dexterous hand manipulation learned by backpropagating through the simulator instead of PPO.
+
+### AI
+
+- **VLA backbones**: newer VLM backbones transplanted into small vision-language-action policies, evaluated on LIBERO.
+- **[PIDM](https://github.com/squarerootminusone/PhysicsInformedDiffusionModels)**: physics-informed diffusion models for topology optimization and Darcy flow.
+- **Hyperspectral imaging**: zero-shot super-resolution and mineral mapping for AVIRIS-NG images (TU Delft, January 2026).
